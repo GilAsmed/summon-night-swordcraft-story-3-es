@@ -31,6 +31,10 @@ Consulta [CAMBIOS.txt](CAMBIOS.txt) para conocer qué se tradujo y qué nombres 
 
 Cada parche corresponde únicamente a su juego.
 
+## Agradecimientos
+
+Gracias a Jaliten_Pixel por su aporte a la saga y por el tiempo y el esfuerzo que dedicó a traducir estos clásicos al español.
+
 ## Uso de IA
 
 La traducción y las herramientas se realizaron con apoyo de inteligencia artificial. Para cuidar el resultado, se revisaron y corrigieron los textos y se jugó de principio a fin en mGBA con ambos protagonistas.
