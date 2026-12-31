@@ -1,0 +1,21 @@
+La piedra de los comienzos | v1.0
+
+Qué se tradujo
+- Historia, diálogos de personajes secundarios, comercios, misiones,
+  decisiones, finales y contenido posterior a la historia.
+- Menús, guardado, objetos, forja, bestiario, comandos de combate,
+  tutoriales, minijuegos y extras.
+- Rótulos gráficos, subtítulo de inicio y cargos de los créditos.
+
+Qué se conservó y por qué
+- Nombres propios de personajes y lugares para mantener su identidad.
+  Los nombres genéricos se traducen: Mina Manig, Pueblo Deckell.
+- Términos de la saga como Craftknight y nombres distintivos de criaturas,
+  armas y técnicas para mantener la continuidad con las demás entregas.
+- Marcas, nombres del equipo original y nombres de botones como START.
+- Se conservan las ilustraciones de las escenas y el audio original.
+
+Ajustes de lectura
+- Tildes, ñ, contornos y espaciado adaptados a la pantalla de GBA.
+- Tamaño intermedio para diálogos destacados que no cabían en una línea.
+- Las zonas y sus subdivisiones se separan con dos puntos.
