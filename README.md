@@ -30,3 +30,11 @@ Consulta [CAMBIOS.txt](CAMBIOS.txt) para conocer qué se tradujo y qué nombres 
 - [Summon Night: Swordcraft Story 2](https://github.com/GilAsmed/summon-night-swordcraft-story-2-es) · Español latino.
 
 Cada parche corresponde únicamente a su juego.
+
+## Uso de IA
+
+La traducción y las herramientas se realizaron con apoyo de inteligencia artificial. Para cuidar el resultado, se revisaron y corrigieron los textos y se jugó de principio a fin en mGBA con ambos protagonistas.
+
+## Aviso
+
+Proyecto de aficionado, sin ánimo de lucro y sin relación con Flight-Plan, Banpresto ni Atlus. No distribuyas la ROM parcheada: comparte solo el parche.
