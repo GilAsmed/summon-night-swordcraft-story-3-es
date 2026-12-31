@@ -41,4 +41,6 @@ La traducción y las herramientas se realizaron con apoyo de inteligencia artifi
 
 ## Aviso
 
-Proyecto de aficionado, sin ánimo de lucro y sin relación con Flight-Plan, Banpresto ni Atlus. No distribuyas la ROM parcheada: comparte solo el parche.
+Proyecto de aficionados sin ánimo de lucro. Los créditos originales de *Summon Night: Craft Sword Monogatari – Hajimari no Ishi* indican © 2005 Flight-Plan y Banpresto. Esta traducción no está afiliada a esas empresas ni a Bandai Namco Entertainment.
+
+Los derechos del juego y sus marcas pertenecen a sus respectivos titulares. No distribuyas la ROM parcheada: comparte solo el parche.
